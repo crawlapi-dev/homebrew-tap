@@ -1,27 +1,27 @@
 class Crawlapi < Formula
   desc "Turn any web page into clean markdown or structured JSON"
   homepage "https://crawlapi.dev"
-  version "0.1.0"
+  version "0.1.1"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/crawlapi-dev/crawl/releases/download/v0.1.0/crawl-aarch64-apple-darwin.tar.gz"
-      sha256 "dfd7ffe612adce18cbcbdc335d9f356ee875321a46e2ba5d01b3176c04b9a1de"
+      url "https://github.com/crawlapi-dev/crawl/releases/download/v0.1.1/crawl-aarch64-apple-darwin.tar.gz"
+      sha256 "8b0b4d97df07b8f07b90427956b8501338190a9201f8358d564441f8e3a77fbc"
     end
     on_intel do
-      url "https://github.com/crawlapi-dev/crawl/releases/download/v0.1.0/crawl-x86_64-apple-darwin.tar.gz"
-      sha256 "49ba35ad10166d38b295dbeadca97d2e4812d4248e2f2d82e883f0fb9797294b"
+      url "https://github.com/crawlapi-dev/crawl/releases/download/v0.1.1/crawl-x86_64-apple-darwin.tar.gz"
+      sha256 "f2024095bc575bd4a3f6dd7ea12570a03905f927d794c706d3a25cb2683fb22a"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/crawlapi-dev/crawl/releases/download/v0.1.0/crawl-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "76bb77628bd19ec2717322c6855ababc7fad726f99a991bb13709716ef4f8a31"
+      url "https://github.com/crawlapi-dev/crawl/releases/download/v0.1.1/crawl-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "3a178036a826440e90ccd6e91672aa515b0f296de77f9357260e424d22a2cb97"
     end
     on_intel do
-      url "https://github.com/crawlapi-dev/crawl/releases/download/v0.1.0/crawl-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "67738001789371f9250c3b3b5671fcfd4f9a995eeff5c5413de1f9a0c634f6e1"
+      url "https://github.com/crawlapi-dev/crawl/releases/download/v0.1.1/crawl-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "601748dfa9634504016da5cae4f7eda238009dfa17cb4e64e3569f0d2e742957"
     end
   end
 
